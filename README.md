@@ -17,6 +17,9 @@ Previously interned at **Bharat Electronics Limited (BEL)** (OT/network security
 | **[finpilot](https://github.com/24f2004729/finpilot)** | TypeScript, React 18, Node.js, Express, SQL | [finpilot-eight-blue.vercel.app](https://finpilot-eight-blue.vercel.app) |
 | **[researchpilot](https://github.com/24f2004729/researchpilot)** | Next.js 15, FastAPI, PostgreSQL + pgvector, Redis | [researchpilot-eosin.vercel.app](https://researchpilot-eosin.vercel.app) |
 | **[algorithmic-dungeon](https://github.com/24f2004729/algorithmic-dungeon)** | Dart, Flutter (104 tests) | [algorithmic-dungeon.vercel.app](https://algorithmic-dungeon.vercel.app) |
+| **[vapt-reporter](https://github.com/24f2004729/vapt-reporter)** | React 18, Flask, ReportLab | [vapt-reporter-web.vercel.app](https://vapt-reporter-web.vercel.app) |
+| **[stocksense](https://github.com/24f2004729/stocksense)** | React 18, Flask, PostgreSQL, JWT | [stocksense-web-three.vercel.app](https://stocksense-web-three.vercel.app) |
+| **[et-money-mentor](https://github.com/24f2004729/et-money-mentor)** | Next.js 14, FastAPI, LangChain, Groq | [et-money-mentor-web.vercel.app](https://et-money-mentor-web.vercel.app) |
 
 ---
 
