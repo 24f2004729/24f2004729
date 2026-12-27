@@ -29,7 +29,7 @@ Previously interned at **Bharat Electronics Limited (BEL)** (OT/network security
 - **[researchpilot](https://github.com/24f2004729/researchpilot):** Evidence-grounded hybrid RAG platform (pgvector HNSW + FTS GIN + RRF), citation validation, and 40-query evaluation suite (`96.88%` Recall@5, `100%` citation validity, `41.9 ms` p50).
 - **[finpilot](https://github.com/24f2004729/finpilot):** Personal finance & budgeting app with integer-cents ledger storage, owner-scoped BOLA/IDOR checks, JWT auth, rate limiting, and CWE-1236 CSV escaping (`32` passing tests).
 - **[stocksense](https://github.com/24f2004729/stocksense):** Stock portfolio & P&L tracker with JWT access/refresh rotation, SQLAlchemy, and live `yfinance` analytics.
-- **[et-money-mentor](https://github.com/24f2004729/et-money-mentor):** Multi-agent financial planning app using Next.js 14, FastAPI, LangChain, and Groq (Llama 3.3 70B).
+- **[et-money-mentor](https://github.com/24f2004729/et-money-mentor):** Multi-agent financial planning app using Next.js 14, FastAPI, LangChain, and Groq (gpt-oss-120b).
 
 ### Machine Learning & Data Science
 - **[industrial-sight-ai](https://github.com/24f2004729/industrial-sight-ai):** PyTorch convolutional autoencoder, 2D anomaly heatmaps, fail-closed gating, 8-state sorting FSM, FastAPI & Streamlit (`46/46` pytest passing).
