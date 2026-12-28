@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 236" width="1200" height="236" role="img" aria-label="Profile Terminal Summary">
+  <defs>
+    <style>
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes hl1 { 0%,24% { opacity: 1; } 25%,100% { opacity: 0.72; } }
+      @keyframes hl2 { 0%,24% { opacity: 0.72; } 25%,49% { opacity: 1; } 50%,100% { opacity: 0.72; } }
+      @keyframes hl3 { 0%,49% { opacity: 0.72; } 50%,74% { opacity: 1; } 75%,100% { opacity: 0.72; } }
+      @keyframes hl4 { 0%,74% { opacity: 0.72; } 75%,100% { opacity: 1; } }
+      @keyframes bar1 { 0%,24% { opacity: 1; } 25%,100% { opacity: 0; } }
+      @keyframes bar2 { 0%,24% { opacity: 0; } 25%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+      @keyframes bar3 { 0%,49% { opacity: 0; } 50%,74% { opacity: 1; } 75%,100% { opacity: 0; } }
+      @keyframes bar4 { 0%,74% { opacity: 0; } 75%,100% { opacity: 1; } }
+      @keyframes blink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+      .l1 { animation: hl1 8s ease-in-out infinite; }
+      .l2 { animation: hl2 8s ease-in-out infinite; }
+      .l3 { animation: hl3 8s ease-in-out infinite; }
+      .l4 { animation: hl4 8s ease-in-out infinite; }
+      .b1 { animation: bar1 8s step-end infinite; }
+      .b2 { animation: bar2 8s step-end infinite; }
+      .b3 { animation: bar3 8s step-end infinite; }
+      .b4 { animation: bar4 8s step-end infinite; }
+      .cur { animation: blink 1s step-end infinite; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="235" rx="14" fill="#020617" stroke="#1e293b" stroke-width="1"/>
+  <path d="M 1 14 Q 1 1 14 1 L 1186 1 Q 1199 1 1199 14 L 1199 36 L 1 36 Z" fill="#0f172a"/>
+  <line x1="1" y1="36" x2="1199" y2="36" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="24" cy="18.5" r="5.5" fill="#ef4444" fill-opacity="0.85"/>
+  <circle cx="42" cy="18.5" r="5.5" fill="#f59e0b" fill-opacity="0.85"/>
+  <circle cx="60" cy="18.5" r="5.5" fill="#10b981" fill-opacity="0.85"/>
+  <text x="600" y="23" text-anchor="middle" fill="#64748b" font-size="12" class="mono">ojas@portfolio ~ /profile</text>
+
+  <!-- Active row left accent bar -->
+  <rect x="14" y="56" width="3" height="20" rx="1.5" fill="#10b981" class="b1"/>
+  <rect x="14" y="90" width="3" height="20" rx="1.5" fill="#38bdf8" class="b2"/>
+  <rect x="14" y="124" width="3" height="20" rx="1.5" fill="#fbbf24" class="b3"/>
+  <rect x="14" y="158" width="3" height="20" rx="1.5" fill="#34d399" class="b4"/>
+
+  <g font-size="14" class="mono">
+    <g class="l1">
+      <text x="32" y="71" fill="#10b981">$</text>
+      <text x="50" y="71" fill="#f8fafc">whoami</text>
+      <text x="236" y="71" fill="#475569">::</text>
+      <text x="266" y="71" fill="#e2e8f0">Ojas Komal Barhate  ·  PCCOE B.Tech IT (8.58)  +  IITM BS DS (7.33; Projects 9.0)</text>
+    </g>
+    <g class="l2">
+      <text x="32" y="105" fill="#10b981">$</text>
+      <text x="50" y="105" fill="#f8fafc">ls internships/</text>
+      <text x="236" y="105" fill="#475569">::</text>
+      <text x="266" y="105" fill="#38bdf8">BEL Data Diode OT (May-Jun 2026)  ·  DRDO-HEMRL Threat Intel (Jan-Mar 2026)</text>
+    </g>
+    <g class="l3">
+      <text x="32" y="139" fill="#10b981">$</text>
+      <text x="50" y="139" fill="#f8fafc">cat highlights.txt</text>
+      <text x="236" y="139" fill="#475569">::</text>
+      <text x="266" y="139" fill="#fbbf24">IIMCFRC 2026 Presented  ·  sktime PR #12207  ·  IEEE Chair  ·  JLPT N5 / N4*</text>
+    </g>
+    <g class="l4">
+      <text x="32" y="173" fill="#10b981">$</text>
+      <text x="50" y="173" fill="#f8fafc">curl /live-demos</text>
+      <text x="236" y="173" fill="#475569">::</text>
+      <text x="266" y="173" fill="#34d399">6 interactive apps live on Vercel with zero-signup demo flows</text>
+    </g>
+    <g>
+      <text x="32" y="207" fill="#10b981">$</text>
+      <rect x="50" y="194" width="9" height="16" fill="#10b981" class="cur"/>
+    </g>
+  </g>
+</svg>
