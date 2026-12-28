@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 256" width="1200" height="256" role="img" aria-label="Isometric 3D Engineering Stack">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", Consolas, ui-monospace, monospace; }
+      @keyframes dash { to { stroke-dashoffset: -28; } }
+      @keyframes bob1 { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+      @keyframes bob2 { 0%,100% { transform: translateY(-5px); } 50% { transform: translateY(1px); } }
+      .rail { stroke-dasharray: 5 9; animation: dash 1.8s linear infinite; }
+      .slabA { animation: bob1 5s ease-in-out infinite; }
+      .slabB { animation: bob2 5s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="256" fill="#0d1117"/>
+  <text x="44" y="20" fill="#6e7681" font-size="11" font-weight="600" letter-spacing="1.6" class="mono">02  //  SYSTEM ARCHITECTURE</text>
+  <line x1="44" y1="30" x2="1156" y2="30" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Isometric dashed rails connecting monoliths -->
+  <line x1="230" y1="126" x2="370" y2="126" stroke="#484f58" stroke-width="1.2" class="rail"/>
+  <line x1="510" y1="126" x2="650" y2="126" stroke="#484f58" stroke-width="1.2" class="rail"/>
+  <line x1="790" y1="126" x2="930" y2="126" stroke="#484f58" stroke-width="1.2" class="rail"/>
+
+  <!-- Monolith 01 -->
+  <g transform="translate(80, 44)">
+    <polygon points="90,130 164,106 90,82 16,106" fill="#010409" opacity="0.72"/>
+    <g class="slabA">
+      <polygon points="16,74 90,98 90,126 16,102" fill="#161b22" stroke="#30363d" stroke-width="0.9"/>
+      <polygon points="90,98 164,74 164,102 90,126" fill="#0a0e13" stroke="#30363d" stroke-width="0.9"/>
+      <polygon points="90,50 164,74 90,98 16,74" fill="#21262d" stroke="#484f58" stroke-width="1"/>
+      <polyline points="16,74 90,50 164,74" fill="none" stroke="#8b949e" stroke-opacity="0.45" stroke-width="1"/>
+      <!-- Minimal etched top square -->
+      <polygon points="90,62 124,74 90,86 56,74" fill="none" stroke="#6e7681" stroke-opacity="0.55" stroke-width="0.9"/>
+      <text x="90" y="78" text-anchor="middle" fill="#c9d1d9" font-size="11" font-weight="700" class="mono">01</text>
+    </g>
+    <text x="90" y="160" text-anchor="middle" fill="#f0f6fc" font-size="12.5" font-weight="700" letter-spacing="0.8" class="sans">FRONTEND</text>
+    <text x="90" y="179" text-anchor="middle" fill="#8b949e" font-size="11" class="mono">React · Next.js · Flutter</text>
+  </g>
+
+  <!-- Monolith 02 -->
+  <g transform="translate(360, 44)">
+    <polygon points="90,130 164,106 90,82 16,106" fill="#010409" opacity="0.72"/>
+    <g class="slabB">
+      <polygon points="16,74 90,98 90,126 16,102" fill="#181d25" stroke="#30363d" stroke-width="0.9"/>
+      <polygon points="90,98 164,74 164,102 90,126" fill="#0a0e13" stroke="#30363d" stroke-width="0.9"/>
+      <polygon points="90,50 164,74 90,98 16,74" fill="#262c35" stroke="#586069" stroke-width="1"/>
+      <polyline points="16,74 90,50 164,74" fill="none" stroke="#b1bac4" stroke-opacity="0.5" stroke-width="1"/>
+      <polygon points="90,62 124,74 90,86 56,74" fill="none" stroke="#8b949e" stroke-opacity="0.55" stroke-width="0.9"/>
+      <text x="90" y="78" text-anchor="middle" fill="#e6edf3" font-size="11" font-weight="700" class="mono">02</text>
+    </g>
+    <text x="90" y="160" text-anchor="middle" fill="#f0f6fc" font-size="12.5" font-weight="700" letter-spacing="0.8" class="sans">BACKEND &amp; APIS</text>
+    <text x="90" y="179" text-anchor="middle" fill="#8b949e" font-size="11" class="mono">FastAPI · Flask · Express</text>
+  </g>
+
+  <!-- Monolith 03 -->
+  <g transform="translate(640, 44)">
+    <polygon points="90,130 164,106 90,82 16,106" fill="#010409" opacity="0.72"/>
+    <g class="slabA">
+      <polygon points="16,74 90,98 90,126 16,102" fill="#1b2028" stroke="#30363d" stroke-width="0.9"/>
+      <polygon points="90,98 164,74 164,102 90,126" fill="#0a0e13" stroke="#30363d" stroke-width="0.9"/>
+      <polygon points="90,50 164,74 90,98 16,74" fill="#2c333d" stroke="#6e7681" stroke-width="1"/>
+      <polyline points="16,74 90,50 164,74" fill="none" stroke="#c9d1d9" stroke-opacity="0.55" stroke-width="1"/>
+      <polygon points="90,62 124,74 90,86 56,74" fill="none" stroke="#b1bac4" stroke-opacity="0.6" stroke-width="0.9"/>
+      <text x="90" y="78" text-anchor="middle" fill="#f0f6fc" font-size="11" font-weight="700" class="mono">03</text>
+    </g>
+    <text x="90" y="160" text-anchor="middle" fill="#f0f6fc" font-size="12.5" font-weight="700" letter-spacing="0.8" class="sans">DATA &amp; ML</text>
+    <text x="90" y="179" text-anchor="middle" fill="#8b949e" font-size="11" class="mono">pgvector · PyTorch · Redis</text>
+  </g>
+
+  <!-- Monolith 04 -->
+  <g transform="translate(920, 44)">
+    <polygon points="90,130 164,106 90,82 16,106" fill="#010409" opacity="0.72"/>
+    <g class="slabB">
+      <polygon points="16,74 90,98 90,126 16,102" fill="#1e242c" stroke="#30363d" stroke-width="0.9"/>
+      <polygon points="90,98 164,74 164,102 90,126" fill="#0a0e13" stroke="#30363d" stroke-width="0.9"/>
+      <polygon points="90,50 164,74 90,98 16,74" fill="#323944" stroke="#8b949e" stroke-width="1"/>
+      <polyline points="16,74 90,50 164,74" fill="none" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1"/>
+      <polygon points="90,62 124,74 90,86 56,74" fill="none" stroke="#d0d7de" stroke-opacity="0.65" stroke-width="0.9"/>
+      <text x="90" y="78" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700" class="mono">04</text>
+    </g>
+    <text x="90" y="160" text-anchor="middle" fill="#f0f6fc" font-size="12.5" font-weight="700" letter-spacing="0.8" class="sans">SECURITY &amp; OT</text>
+    <text x="90" y="179" text-anchor="middle" fill="#8b949e" font-size="11" class="mono">OWASP · VAPT · ICS/SCADA</text>
+  </g>
+
+  <line x1="44" y1="246" x2="1156" y2="246" stroke="#21262d" stroke-width="1"/>
+</svg>
