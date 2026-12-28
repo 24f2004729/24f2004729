@@ -67,17 +67,7 @@ Every deployed full-stack app includes a 1-click demo mode so you can test the r
 
 </details>
 
-<details>
-<summary><b>Internships, Research, Open Source & Leadership</b></summary>
-<br>
-
-- **Bharat Electronics Limited (BEL), Bengaluru** (`May 2026 - Jun 2026`) - Cyber Security Intern, Network & Cyber Security (SBU/CSG): OT Protocol Development for Data Diode (Modbus TCP, DNP3, MQTT).
-- **DRDO - HEMRL, Pune** (`Jan 2026 - Mar 2026`) - Software Engineering Intern, Computer Networking & Software Group: AI-Powered Surveillance & Threat Intelligence System.
-- **Research Publication** - Presented *"Policy Shocks and Capital Market Efficiency: An Event Study of India's Carbon Credit Trading Scheme"* at **IIM Calcutta Finance Research Conference (IIMCFRC 2026)**, Dec 2026.
-- **Open Source** - Submitted bugfix PR [#12207](https://github.com/sktime/sktime/pull/12207) in **sktime** fixing labels column collision in *StatThresholdAnomaliser*.
-- **Leadership & Honors** - Chair, IEEE Information Theory Society Chapter (PCCOE); Co-Chair, PCCOE IEEE Student Branch; 3rd Prize, IEEE Pune Section InV.Ent Pitch Competition (`2025 & 2026`).
-
-</details>
+ 
 
 ---
 
