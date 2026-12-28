@@ -1,8 +1,7 @@
 # Ojas Komal Barhate
 
 Dual-degree undergraduate in **Information Technology** (PCCOE, Pune) and **Data Science & Applications** (IIT Madras).
-Previously interned at **Bharat Electronics Limited (BEL)** (OT/network security) and **DRDO-HEMRL** (AI surveillance data pipelines).
-
+ 
 - **Research:** Presented *"Policy Shocks and Capital Market Efficiency: An Event Study of India's Carbon Credit Trading Scheme"* at **IIM Calcutta Finance Research Conference (IIMCFRC 2026)**.
 - **Open Source:** PR [#12207](https://github.com/sktime/sktime/pull/12207) in **sktime** (*StatThresholdAnomaliser* column collision fix).
 - **Languages:** English | Japanese (JLPT N5 certified; N4 result awaited, Dec 2026 attempt)
