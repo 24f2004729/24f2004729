@@ -16,13 +16,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Generate monochrome github-contribution-grid-snake SVGs
+      - name: Generate Japanese Industrial vermilion-brass contribution snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=#0d1117&color_dots=#ebedf0,#d0d7de,#8c959f,#424a53,#1f2328
-            dist/github-contribution-grid-snake-dark.svg?color_snake=#e6edf3&color_dots=#161b22,#2d333b,#484f58,#8b949e,#f0f6fc
+            dist/github-contribution-grid-snake.svg?color_snake=#d6402b&color_dots=#f2eae0,#d9cfc0,#a89b88,#22334d,#111214
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#d6402b&color_dots=#18191e,#22334d,#355070,#c99a49,#f2eae0
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 

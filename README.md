@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="./assets/hero-3d.gif" alt="Ojas Komal Barhate - 3D Monochrome Profile Header" width="100%" />
+  <img src="./assets/hero-3d.gif" alt="Ojas Komal Barhate - Japanese Industrial 3D Astrolabe" width="100%" />
 </p>
 
 <p align="center">
-  <a href="mailto:o.k.barhate@gmail.com"><img src="https://img.shields.io/badge/Email-o.k.barhate%40gmail.com-161b22?style=flat-square&logo=maildotru&logoColor=e6edf3&labelColor=0d1117" alt="Email" /></a>
-  <a href="https://github.com/sktime/sktime/pull/12207"><img src="https://img.shields.io/badge/Open_Source-sktime_PR_%2312207-161b22?style=flat-square&logo=github&logoColor=e6edf3&labelColor=0d1117" alt="sktime PR 12207" /></a>
-  <img src="https://img.shields.io/badge/Research-IIMCFRC_2026-161b22?style=flat-square&labelColor=0d1117" alt="IIMCFRC 2026" />
-  <img src="https://img.shields.io/badge/Japanese-JLPT_N5_%7C_N4*-161b22?style=flat-square&labelColor=0d1117" alt="JLPT N5" />
+  <a href="mailto:o.k.barhate@gmail.com"><img src="https://img.shields.io/badge/Email-o.k.barhate%40gmail.com-d6402b?style=flat-square&logo=maildotru&logoColor=f2eae0&labelColor=18191c" alt="Email" /></a>
+  <a href="https://github.com/sktime/sktime/pull/12207"><img src="https://img.shields.io/badge/Open_Source-sktime_PR_%2312207-2c4568?style=flat-square&logo=github&logoColor=f2eae0&labelColor=18191c" alt="sktime PR 12207" /></a>
+  <img src="https://img.shields.io/badge/Research-IIMCFRC_2026-c99a49?style=flat-square&logoColor=18191c&labelColor=18191c" alt="IIMCFRC 2026" />
+  <img src="https://img.shields.io/badge/Japanese-JLPT_N5_%7C_N4*-2c4568?style=flat-square&labelColor=18191c" alt="JLPT N5" />
 </p>
 
 <p align="center">
-  <img src="./assets/stack-3d.svg" alt="Isometric 3D System Architecture" width="100%" />
+  <img src="./assets/stack-3d.svg" alt="Japanese Industrial Isometric 3D Architecture" width="100%" />
 </p>
 
 ---
@@ -19,12 +19,12 @@
 
 | Application | Stack | Demo | Source |
 | :--- | :--- | :---: | :---: |
-| **FinPilot** | TypeScript, React 18, Node.js, Express, SQL | [Open](https://finpilot-eight-blue.vercel.app) | [Code](https://github.com/24f2004729/finpilot) |
-| **StockSense** | React 18, Flask, Neon PostgreSQL, JWT | [Open](https://stocksense-web-three.vercel.app) | [Code](https://github.com/24f2004729/stocksense) |
-| **ResearchPilot** | Next.js 15, FastAPI, pgvector, Hybrid RAG | [Open](https://researchpilot-eosin.vercel.app) | [Code](https://github.com/24f2004729/researchpilot) |
-| **VAPT Reporter** | React 18, Flask, ReportLab XML-to-PDF | [Open](https://vapt-reporter-web.vercel.app) | [Code](https://github.com/24f2004729/vapt-reporter) |
-| **ET Money Mentor** | Next.js 14, FastAPI, LangChain, Groq | [Open](https://et-money-mentor-web.vercel.app) | [Code](https://github.com/24f2004729/et-money-mentor) |
-| **Algorithmic Dungeon** | Dart, Flutter Web CanvasKit | [Open](https://algorithmic-dungeon.vercel.app) | [Code](https://github.com/24f2004729/algorithmic-dungeon) |
+| **FinPilot** | TypeScript, React 18, Node.js, Express, SQL | [![Open](https://img.shields.io/badge/Open-d6402b?style=flat-square)](https://finpilot-eight-blue.vercel.app) | [Code](https://github.com/24f2004729/finpilot) |
+| **StockSense** | React 18, Flask, Neon PostgreSQL, JWT | [![Open](https://img.shields.io/badge/Open-2c4568?style=flat-square)](https://stocksense-web-three.vercel.app) | [Code](https://github.com/24f2004729/stocksense) |
+| **ResearchPilot** | Next.js 15, FastAPI, pgvector, Hybrid RAG | [![Open](https://img.shields.io/badge/Open-c99a49?style=flat-square)](https://researchpilot-eosin.vercel.app) | [Code](https://github.com/24f2004729/researchpilot) |
+| **VAPT Reporter** | React 18, Flask, ReportLab XML-to-PDF | [![Open](https://img.shields.io/badge/Open-d6402b?style=flat-square)](https://vapt-reporter-web.vercel.app) | [Code](https://github.com/24f2004729/vapt-reporter) |
+| **ET Money Mentor** | Next.js 14, FastAPI, LangChain, Groq | [![Open](https://img.shields.io/badge/Open-c99a49?style=flat-square)](https://et-money-mentor-web.vercel.app) | [Code](https://github.com/24f2004729/et-money-mentor) |
+| **Algorithmic Dungeon** | Dart, Flutter Web CanvasKit | [![Play](https://img.shields.io/badge/Play-2c4568?style=flat-square)](https://algorithmic-dungeon.vercel.app) | [Code](https://github.com/24f2004729/algorithmic-dungeon) |
 
 ---
 
@@ -77,7 +77,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/24f2004729/24f2004729/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/24f2004729/24f2004729/output/github-contribution-grid-snake.svg" />
-    <img alt="Monochrome contribution grid animation" src="https://raw.githubusercontent.com/24f2004729/24f2004729/output/github-contribution-grid-snake.svg" width="100%" />
+    <img alt="Japanese Industrial contribution grid snake" src="https://raw.githubusercontent.com/24f2004729/24f2004729/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
 </p>
 

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 256" width="1200" height="256" role="img" aria-label="Isometric 3D Engineering Stack">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 264" width="1200" height="264" role="img" aria-label="Japanese Industrial 3D Stack Architecture">
   <defs>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
@@ -6,81 +6,77 @@
       @keyframes dash { to { stroke-dashoffset: -28; } }
       @keyframes bob1 { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
       @keyframes bob2 { 0%,100% { transform: translateY(-5px); } 50% { transform: translateY(1px); } }
-      .rail { stroke-dasharray: 5 9; animation: dash 1.8s linear infinite; }
-      .slabA { animation: bob1 5s ease-in-out infinite; }
-      .slabB { animation: bob2 5s ease-in-out infinite; }
+      .rail { stroke-dasharray: 5 9; animation: dash 1.6s linear infinite; }
+      .slabA { animation: bob1 4.8s ease-in-out infinite; }
+      .slabB { animation: bob2 4.8s ease-in-out infinite; }
     </style>
   </defs>
 
-  <rect width="1200" height="256" fill="#0d1117"/>
-  <text x="44" y="20" fill="#6e7681" font-size="11" font-weight="600" letter-spacing="1.6" class="mono">02  //  SYSTEM ARCHITECTURE</text>
-  <line x1="44" y1="30" x2="1156" y2="30" stroke="#21262d" stroke-width="1"/>
+  <rect width="1200" height="264" fill="#0e0f12"/>
+  <rect x="44" y="12" width="8" height="8" fill="#d6402b"/>
+  <text x="60" y="20" fill="#c99a49" font-size="11" font-weight="700" letter-spacing="1.6" class="mono">02  //  SYSTEM ARCHITECTURE</text>
+  <line x1="44" y1="32" x2="1156" y2="32" stroke="#332e27" stroke-width="1"/>
 
-  <!-- Isometric dashed rails connecting monoliths -->
-  <line x1="230" y1="126" x2="370" y2="126" stroke="#484f58" stroke-width="1.2" class="rail"/>
-  <line x1="510" y1="126" x2="650" y2="126" stroke="#484f58" stroke-width="1.2" class="rail"/>
-  <line x1="790" y1="126" x2="930" y2="126" stroke="#484f58" stroke-width="1.2" class="rail"/>
+  <!-- Animated warm brass connecting rails -->
+  <line x1="230" y1="126" x2="370" y2="126" stroke="#c99a49" stroke-opacity="0.7" stroke-width="1.4" class="rail"/>
+  <line x1="510" y1="126" x2="650" y2="126" stroke="#f2eae0" stroke-opacity="0.65" stroke-width="1.4" class="rail"/>
+  <line x1="790" y1="126" x2="930" y2="126" stroke="#d6402b" stroke-opacity="0.8" stroke-width="1.4" class="rail"/>
 
-  <!-- Monolith 01 -->
-  <g transform="translate(80, 44)">
-    <polygon points="90,130 164,106 90,82 16,106" fill="#010409" opacity="0.72"/>
+  <!-- 01: Ai-Indigo Frontend -->
+  <g transform="translate(80, 48)">
+    <polygon points="90,132 164,108 90,84 16,108" fill="#060709" opacity="0.85"/>
     <g class="slabA">
-      <polygon points="16,74 90,98 90,126 16,102" fill="#161b22" stroke="#30363d" stroke-width="0.9"/>
-      <polygon points="90,98 164,74 164,102 90,126" fill="#0a0e13" stroke="#30363d" stroke-width="0.9"/>
-      <polygon points="90,50 164,74 90,98 16,74" fill="#21262d" stroke="#484f58" stroke-width="1"/>
-      <polyline points="16,74 90,50 164,74" fill="none" stroke="#8b949e" stroke-opacity="0.45" stroke-width="1"/>
-      <!-- Minimal etched top square -->
-      <polygon points="90,62 124,74 90,86 56,74" fill="none" stroke="#6e7681" stroke-opacity="0.55" stroke-width="0.9"/>
-      <text x="90" y="78" text-anchor="middle" fill="#c9d1d9" font-size="11" font-weight="700" class="mono">01</text>
+      <polygon points="16,74 90,98 90,128 16,104" fill="#1b2b42" stroke="#2f486b" stroke-width="0.9"/>
+      <polygon points="90,98 164,74 164,104 90,128" fill="#101a29" stroke="#233754" stroke-width="0.9"/>
+      <polygon points="90,50 164,74 90,98 16,74" fill="#2c4568" stroke="#6489b8" stroke-width="1"/>
+      <polygon points="90,62 126,74 90,86 54,74" fill="none" stroke="#f2eae0" stroke-opacity="0.55" stroke-width="0.9"/>
+      <text x="90" y="78" text-anchor="middle" fill="#f2eae0" font-size="11.5" font-weight="700" class="mono">01</text>
     </g>
-    <text x="90" y="160" text-anchor="middle" fill="#f0f6fc" font-size="12.5" font-weight="700" letter-spacing="0.8" class="sans">FRONTEND</text>
-    <text x="90" y="179" text-anchor="middle" fill="#8b949e" font-size="11" class="mono">React · Next.js · Flutter</text>
+    <text x="90" y="164" text-anchor="middle" fill="#f2eae0" font-size="12.5" font-weight="700" letter-spacing="0.9" class="sans">FRONTEND</text>
+    <text x="90" y="183" text-anchor="middle" fill="#9ea6b3" font-size="11" class="mono">React · Next.js · Flutter</text>
   </g>
 
-  <!-- Monolith 02 -->
-  <g transform="translate(360, 44)">
-    <polygon points="90,130 164,106 90,82 16,106" fill="#010409" opacity="0.72"/>
+  <!-- 02: Washi Ink & Cream Backend -->
+  <g transform="translate(360, 48)">
+    <polygon points="90,132 164,108 90,84 16,108" fill="#060709" opacity="0.85"/>
     <g class="slabB">
-      <polygon points="16,74 90,98 90,126 16,102" fill="#181d25" stroke="#30363d" stroke-width="0.9"/>
-      <polygon points="90,98 164,74 164,102 90,126" fill="#0a0e13" stroke="#30363d" stroke-width="0.9"/>
-      <polygon points="90,50 164,74 90,98 16,74" fill="#262c35" stroke="#586069" stroke-width="1"/>
-      <polyline points="16,74 90,50 164,74" fill="none" stroke="#b1bac4" stroke-opacity="0.5" stroke-width="1"/>
-      <polygon points="90,62 124,74 90,86 56,74" fill="none" stroke="#8b949e" stroke-opacity="0.55" stroke-width="0.9"/>
-      <text x="90" y="78" text-anchor="middle" fill="#e6edf3" font-size="11" font-weight="700" class="mono">02</text>
+      <polygon points="16,74 90,98 90,128 16,104" fill="#d9cfc0" stroke="#f2eae0" stroke-width="0.8"/>
+      <polygon points="90,98 164,74 164,104 90,128" fill="#a89b88" stroke="#8a7e6d" stroke-width="0.8"/>
+      <polygon points="90,50 164,74 90,98 16,74" fill="#f2eae0" stroke="#ffffff" stroke-width="1"/>
+      <polygon points="90,62 126,74 90,86 54,74" fill="none" stroke="#22334d" stroke-opacity="0.5" stroke-width="0.9"/>
+      <text x="90" y="78" text-anchor="middle" fill="#18191c" font-size="11.5" font-weight="800" class="mono">02</text>
     </g>
-    <text x="90" y="160" text-anchor="middle" fill="#f0f6fc" font-size="12.5" font-weight="700" letter-spacing="0.8" class="sans">BACKEND &amp; APIS</text>
-    <text x="90" y="179" text-anchor="middle" fill="#8b949e" font-size="11" class="mono">FastAPI · Flask · Express</text>
+    <text x="90" y="164" text-anchor="middle" fill="#f2eae0" font-size="12.5" font-weight="700" letter-spacing="0.9" class="sans">BACKEND &amp; APIS</text>
+    <text x="90" y="183" text-anchor="middle" fill="#c9c0b2" font-size="11" class="mono">FastAPI · Flask · Express</text>
   </g>
 
-  <!-- Monolith 03 -->
-  <g transform="translate(640, 44)">
-    <polygon points="90,130 164,106 90,82 16,106" fill="#010409" opacity="0.72"/>
+  <!-- 03: Brushed Brass Data & ML -->
+  <g transform="translate(640, 48)">
+    <polygon points="90,132 164,108 90,84 16,108" fill="#060709" opacity="0.85"/>
     <g class="slabA">
-      <polygon points="16,74 90,98 90,126 16,102" fill="#1b2028" stroke="#30363d" stroke-width="0.9"/>
-      <polygon points="90,98 164,74 164,102 90,126" fill="#0a0e13" stroke="#30363d" stroke-width="0.9"/>
-      <polygon points="90,50 164,74 90,98 16,74" fill="#2c333d" stroke="#6e7681" stroke-width="1"/>
-      <polyline points="16,74 90,50 164,74" fill="none" stroke="#c9d1d9" stroke-opacity="0.55" stroke-width="1"/>
-      <polygon points="90,62 124,74 90,86 56,74" fill="none" stroke="#b1bac4" stroke-opacity="0.6" stroke-width="0.9"/>
-      <text x="90" y="78" text-anchor="middle" fill="#f0f6fc" font-size="11" font-weight="700" class="mono">03</text>
+      <polygon points="16,74 90,98 90,128 16,104" fill="#8f6b2e" stroke="#b89046" stroke-width="0.9"/>
+      <polygon points="90,98 164,74 164,104 90,128" fill="#5b4219" stroke="#735523" stroke-width="0.9"/>
+      <polygon points="90,50 164,74 90,98 16,74" fill="#c99a49" stroke="#f0d38c" stroke-width="1"/>
+      <polygon points="90,62 126,74 90,86 54,74" fill="none" stroke="#231a0b" stroke-opacity="0.55" stroke-width="0.9"/>
+      <text x="90" y="78" text-anchor="middle" fill="#18130a" font-size="11.5" font-weight="800" class="mono">03</text>
     </g>
-    <text x="90" y="160" text-anchor="middle" fill="#f0f6fc" font-size="12.5" font-weight="700" letter-spacing="0.8" class="sans">DATA &amp; ML</text>
-    <text x="90" y="179" text-anchor="middle" fill="#8b949e" font-size="11" class="mono">pgvector · PyTorch · Redis</text>
+    <text x="90" y="164" text-anchor="middle" fill="#f2eae0" font-size="12.5" font-weight="700" letter-spacing="0.9" class="sans">DATA &amp; ML</text>
+    <text x="90" y="183" text-anchor="middle" fill="#d8b97c" font-size="11" class="mono">pgvector · PyTorch · Redis</text>
   </g>
 
-  <!-- Monolith 04 -->
-  <g transform="translate(920, 44)">
-    <polygon points="90,130 164,106 90,82 16,106" fill="#010409" opacity="0.72"/>
+  <!-- 04: Vermilion Lacquer Security & OT -->
+  <g transform="translate(920, 48)">
+    <polygon points="90,132 164,108 90,84 16,108" fill="#060709" opacity="0.85"/>
     <g class="slabB">
-      <polygon points="16,74 90,98 90,126 16,102" fill="#1e242c" stroke="#30363d" stroke-width="0.9"/>
-      <polygon points="90,98 164,74 164,102 90,126" fill="#0a0e13" stroke="#30363d" stroke-width="0.9"/>
-      <polygon points="90,50 164,74 90,98 16,74" fill="#323944" stroke="#8b949e" stroke-width="1"/>
-      <polyline points="16,74 90,50 164,74" fill="none" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1"/>
-      <polygon points="90,62 124,74 90,86 56,74" fill="none" stroke="#d0d7de" stroke-opacity="0.65" stroke-width="0.9"/>
-      <text x="90" y="78" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="700" class="mono">04</text>
+      <polygon points="16,74 90,98 90,128 16,104" fill="#9c2c1d" stroke="#c94633" stroke-width="0.9"/>
+      <polygon points="90,98 164,74 164,104 90,128" fill="#631b11" stroke="#852417" stroke-width="0.9"/>
+      <polygon points="90,50 164,74 90,98 16,74" fill="#d6402b" stroke="#f07e6b" stroke-width="1"/>
+      <polygon points="90,62 126,74 90,86 54,74" fill="none" stroke="#f2eae0" stroke-opacity="0.7" stroke-width="0.9"/>
+      <text x="90" y="78" text-anchor="middle" fill="#fff5ed" font-size="11.5" font-weight="800" class="mono">04</text>
     </g>
-    <text x="90" y="160" text-anchor="middle" fill="#f0f6fc" font-size="12.5" font-weight="700" letter-spacing="0.8" class="sans">SECURITY &amp; OT</text>
-    <text x="90" y="179" text-anchor="middle" fill="#8b949e" font-size="11" class="mono">OWASP · VAPT · ICS/SCADA</text>
+    <text x="90" y="164" text-anchor="middle" fill="#f2eae0" font-size="12.5" font-weight="700" letter-spacing="0.9" class="sans">SECURITY &amp; OT</text>
+    <text x="90" y="183" text-anchor="middle" fill="#e88777" font-size="11" class="mono">OWASP · VAPT · ICS/SCADA</text>
   </g>
 
-  <line x1="44" y1="246" x2="1156" y2="246" stroke="#21262d" stroke-width="1"/>
+  <line x1="44" y1="252" x2="1156" y2="252" stroke="#332e27" stroke-width="1"/>
 </svg>
